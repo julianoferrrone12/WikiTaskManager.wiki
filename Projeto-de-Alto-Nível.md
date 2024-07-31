@@ -38,7 +38,7 @@ Essa parte é responsável por desenvolver uma interface que os usuários possam
 
 * Interações com a Api:
 
-  * Recebendo da parte do cliente requisições get, create, update, ou delete para manipular as tarefas.
+  * Recebendo da parte do cliente requisições get, post, put, ou delete para manipular as tarefas.
   * Lidando com as operações correspondentes no banco de dados (e.g., inserindo uma nova tarefa, deletando uma tarefa, etc), e retornando as respostas proporcionais.
 
 ## 🗄️ Banco de Dados
