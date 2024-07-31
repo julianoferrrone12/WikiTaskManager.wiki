@@ -2,7 +2,7 @@ O projeto de alto nível de uma aplicação web para gerenciar uma Lista de Tare
 
 ## 🖥️ Interface do Usuário (UI)
 
-Essa parte é responsável por desenvolver uma interface que os usuários possam interagir com a aplicação seja listando, criando, editando ou deletando tarefas
+Essa parte é responsável por desenvolver uma interface que os usuários possam interagir com a aplicação seja listando, criando, editando ou deletando tarefas.
 
 * Componentes UI incluem:
 
