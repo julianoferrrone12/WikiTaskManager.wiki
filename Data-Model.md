@@ -10,9 +10,9 @@
   * createdDate (Data de criação): Data de criação da tarefa
 
 <p align="center">
-  <img src="![image](https://github.com/user-attachments/assets/d7c0a242-8194-4f82-ad23-7574a977348c)" >
+  <img src="https://github.com/user-attachments/assets/d7c0a242-8194-4f82-ad23-7574a977348c" >
 </p>
 
 <p align="center">
-  <img src="![image](https://github.com/user-attachments/assets/36bb23d7-180c-4607-9b23-27a749a71b65)" >
+  <img src="https://github.com/user-attachments/assets/36bb23d7-180c-4607-9b23-27a749a71b65" >
 </p>
