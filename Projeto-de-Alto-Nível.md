@@ -18,7 +18,7 @@ O projeto de alto nível de uma aplicação web para gerenciar uma Lista de Tare
 
 * Interações com a aplicação:
 
-  * Usuário clica para criar nova tarefas e salva.
+  * Usuário clica para criar nova tarefas e salvar.
   * Usuário visualiza uma lista das tarefas salvas.
   * Usuário clica na tarefa e vê o corpo completo da mesma com descrição e a data de sua criação.
   * Usuário pode clicar para deletar uma tarefa.
