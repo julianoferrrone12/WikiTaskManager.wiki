@@ -18,4 +18,4 @@ Crie uma aplicação web para gerenciar uma Lista de Tarefas. A aplicação deve
 * Banco de Dados: Postgres
 * Persistência dos dados: utilize como ORM o EntityFramework Core
 
-### ❗Utilize a barra lateral para navegar pelas paginas
+### ❗Utilize a barra lateral para navegar pelas paginas (Task Manager Wiki docs)
