@@ -17,3 +17,5 @@ Crie uma aplicação web para gerenciar uma Lista de Tarefas. A aplicação deve
 * Frontend: Angular
 * Banco de Dados: Postgres
 * Persistência dos dados: utilize como ORM o EntityFramework Core
+
+### ❗Utilize a barra lateral para navegar pelas paginas
