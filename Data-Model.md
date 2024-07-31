@@ -14,5 +14,5 @@
 </p>
 
 <p align="center">
-  <img src="![image](![image](https://github.com/user-attachments/assets/36bb23d7-180c-4607-9b23-27a749a71b65))" >
+  <img src="![image](https://github.com/user-attachments/assets/36bb23d7-180c-4607-9b23-27a749a71b65)" >
 </p>
