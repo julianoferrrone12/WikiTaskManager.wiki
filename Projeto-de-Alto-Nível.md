@@ -26,6 +26,14 @@ Essa parte é responsável por desenvolver uma interface que os usuários possam
   * Usuário pode clicar para ordenar a listagem das tarefas por nome e data de criação.
   * Usuário pode selecionar por qual página ele quer navegar.
 
+* Design
+
+Na idealização e construção do design da aplicação foi utilizada como inspiração a própria identidade visual da Keevo. Tanto as cores e tipografia, quanto a logo, que recebeu uma releitura que faz alusão à original, foram cuidadosamente escolhidos para manter a essência dos softwares desenvolvidos pela empresa, garantindo uma experiência visual consistente e alinhada com a marca.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/83e94b82-e343-4888-b9a6-7fbc88494bcb" >
+</p>
+
 ## 🌐 API
 
 * A Api é responsável por gerenciar os requests e responses entre o cliente (user's browser) e o banco de dados.
