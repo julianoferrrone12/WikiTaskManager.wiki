@@ -32,9 +32,9 @@ Essa parte é responsável por desenvolver uma interface que os usuários possam
 
 * A Api foi construída para lidar com um CRUD (Create, Read, Update, Delete) para manipular as tarefas.
 
-* Utiliza o **Swagger **para a documentação e teste da Api.
+* Utiliza o **Swagger** para a documentação e teste da Api.
 
-* Utiliza o **Docker **para a conteinerização da Api e do banco de dados.
+* Utiliza o **Docker** para a conteinerização da Api e do banco de dados.
 
 * Interações com a Api:
 
