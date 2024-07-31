@@ -45,7 +45,7 @@ Essa parte é responsável por desenvolver uma interface que os usuários possam
 
 * O banco de dados armazena todas as tarefas salvas com base no data model.
 
-* Utilizando um banco de dados relacional como o Postgres
+* Utilizando um banco de dados relacional como o PostgresSQL
 
 * Interações com o Banco de dados:
 
