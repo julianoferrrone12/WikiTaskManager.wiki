@@ -1,14 +1,18 @@
-## 🖌️ How a note will be modelled considering the required properties
+## 🖌️ Como as tarefas foram modeladas para atender suas propriedades
 
 
-* To model a note with the properties user_id, name, description, and completed, let's consider the following definitions:
+* Para modelar um tarefa que possui id, nome, descrição, status e data de criação foi considerado as seguintes definições:
 
-  * user_id (User ID): Identifies the user to which the note is associated.
-  * name (Name): The title or name of the note.
-  * description (Description): An optional description providing further information about the note.
-  * completed (Completed): Indicates whether the note has been marked as completed or not.
+  * id (Id): Identificador único da tarefa.
+  * name (Nome): Nome da tarefa.
+  * description (Descrição): Descrição opcional da tarefa.
+  * status (Status): Status da tarefa que alterna em Não iniciada, Em andamento e Realizada.
+  * createdDate (Data de criação): Data de criação da tarefa
 
 <p align="center">
-  <img src="https://github.com/julianoferrrone12/Wiki_Note_APP/assets/62573072/0774da05-7232-43f2-ae39-8f1fc19bacda" >
+  <img src="![image](https://github.com/user-attachments/assets/d7c0a242-8194-4f82-ad23-7574a977348c)" >
 </p>
 
+<p align="center">
+  <img src="![image](![image](https://github.com/user-attachments/assets/36bb23d7-180c-4607-9b23-27a749a71b65))" >
+</p>
