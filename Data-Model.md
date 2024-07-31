@@ -1,11 +1,12 @@
 ## 🖌️ Como as tarefas foram modeladas para atender suas propriedades
 
-* Para modelar uma tarefa que possui id, nome, descrição, status e data de criação foram consideradas as seguintes definições:
+Para modelar uma tarefa que possui id, nome, descrição, status e data de criação foram consideradas as seguintes definições:
+
   * id (Id): Identificador único da tarefa.
   * name (Nome): Nome da tarefa.
   * description (Descrição): Descrição opcional da tarefa.
   * status (Status): Status da tarefa que alterna entre Não iniciada, Em andamento e Realizada.
-  * createdDate (Data de criação): Data de criação da tarefa
+  * createdDate (Data de criação): Data de criação da tarefa.
 
 <table>
   <tr>
