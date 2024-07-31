@@ -11,10 +11,10 @@ Essa parte é responsável por desenvolver uma interface que os usuários possam
   * Botão para editar tarefas.
   * Botão para deletar tarefas.
   * Tarefas salvas listadas e distribuídas em cards.
-  * Sistema de ordenação por nome e data de criação (default).
-  * Sistema de busca dinâmica pelo nome da tarefa.
+  * **Sistema de ordenação** por nome e data de criação (default).
+  * **Sistema de busca dinâmica** pelo nome da tarefa.
   * Sistema de filtros pelo status da tarefa.
-  * Sistema de paginação com número máximo de elementos por página e numero de páginas.
+  * **Sistema de paginação** com número máximo de elementos por página e numero de páginas.
 
 * Interações com a aplicação:
 
@@ -32,9 +32,9 @@ Essa parte é responsável por desenvolver uma interface que os usuários possam
 
 * A Api foi construída para lidar com um CRUD (Create, Read, Update, Delete) para manipular as tarefas.
 
-* Utiliza o Swagger para a documentação e teste da Api.
+* Utiliza o **Swagger **para a documentação e teste da Api.
 
-* Utiliza o Docker para a conteinerização da Api e do banco de dados.
+* Utiliza o **Docker **para a conteinerização da Api e do banco de dados.
 
 * Interações com a Api:
 
